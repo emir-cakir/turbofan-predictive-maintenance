@@ -1,0 +1,33 @@
+# Veri seti (boyut/lisans nedeniyle repoya dahil değil)
+data/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+
+# Sanal ortamlar
+venv/
+.venv/
+env/
+ENV/
+
+# Model / checkpoint dosyaları (büyükse LFS kullanılabilir, yoksa açık bırak)
+# *.pkl
+# *.pt
+
+# OS / editör
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Diğer
+*.log
