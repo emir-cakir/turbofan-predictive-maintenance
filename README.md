@@ -9,7 +9,6 @@ Jet motoru sensör verilerinden **Remaining Useful Life (RUL)** — motorun arı
 - [Sonuçlar](#sonuçlar)
 - [Kurulum](#kurulum)
 - [Proje Yapısı](#proje-yapısı)
-- [Notlar ve Geliştirme Fikirleri](#notlar-ve-geliştirme-fikirleri)
 
 ## Veri Seti
 
@@ -74,7 +73,7 @@ Veri setini yukarıdaki [Veri Seti](#veri-seti) bölümündeki gibi `data/` klas
 ```
 turbofan-predictive-maintenance/
 ├── data/                  # NASA CMAPSS verisi (repoya dahil değil, bkz. Veri Seti)
-├── rul_prediction.ipynb              # Ana notebook: EDA → feature engineering → modeller → değerlendirme
+├── rul_prediction.ipynb   # Ana notebook: EDA → feature engineering → modeller → değerlendirme
 ├── scaler.pkl             # Eğitilmiş StandardScaler
 ├── xgb_model.pkl          # Eğitilmiş XGBoost modeli
 ├── lstm_model.pt          # Eğitilmiş LSTM ağırlıkları (PyTorch state_dict)
